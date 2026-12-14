@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#03060c">
-  <meta name="description" content="Sandesh Kadel — full-stack developer and Computer Engineering student in Kathmandu, Nepal. Explore selected work, technologies and interests.">
+  <meta name="theme-color" content="#02050b">
+  <meta name="description" content="Sandesh Kadel — full-stack developer, Computer Engineering student and AI builder in Kathmandu, Nepal.">
   <meta property="og:title" content="Sandesh Kadel | Developer Portfolio">
-  <meta property="og:description" content="A developer profile with an animated binary portrait and a matrix-inspired digital atmosphere.">
-  <meta property="og:image" content="assets/profile-overview.gif">
+  <meta property="og:description" content="A digital profile with a particle-built binary portrait, falling code and a responsive developer overview.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/Sandeshkadel/Sandeshkadel/main/assets/profile-preview.webp">
   <title>Sandesh Kadel | Developer Portfolio</title>
   <link rel="preload" as="image" href="assets/portrait-cutout.webp" type="image/webp">
   <link rel="stylesheet" href="styles.css">
@@ -19,29 +19,32 @@
   <div class="ambient-glow ambient-glow--two" aria-hidden="true"></div>
 
   <main class="profile-layout">
-    <section class="portrait-panel" aria-label="Portrait of Sandesh Kadel">
+    <section class="portrait-panel" id="portrait-panel" aria-label="Interactive digital portrait of Sandesh Kadel">
       <div class="portrait-grid" aria-hidden="true"></div>
       <div class="portrait-frame" aria-hidden="true"></div>
-      <div class="portrait-status"><span class="status-dot"></span> DIGITAL PROFILE / ONLINE</div>
+      <div class="portrait-status"><span class="status-dot"></span> DIGITAL PROFILE <span class="status-separator">/</span> ONLINE</div>
       <img
         class="portrait-image"
+        id="portrait-source"
         src="assets/portrait-cutout.webp"
-        alt="Sandesh Kadel wearing a black suit and tie, standing with his arms crossed."
-        width="640"
-        height="853"
+        alt="Sandesh Kadel wearing a black suit and tie, standing with his arms crossed. Move the pointer over the portrait to reveal its natural colours in that area."
+        width="480"
+        height="640"
         fetchpriority="high"
         decoding="async"
       >
+      <canvas id="portrait-canvas" aria-hidden="true"></canvas>
       <div class="portrait-scanline" aria-hidden="true"></div>
       <p class="portrait-caption">01010011 01000001 01001110 01000100 01000101 01010011 01001000</p>
+      <p class="portrait-hint">MOVE POINTER TO REVEAL COLOUR <span aria-hidden="true">⌖</span></p>
     </section>
 
     <section class="profile-content" aria-labelledby="profile-name">
       <header class="intro">
-        <p class="eyebrow"><span class="eyebrow-line"></span> COMPUTER SCIENCE · SOFTWARE ENGINEERING · AI</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> COMPUTER SCIENCE <span>·</span> SOFTWARE ENGINEERING <span>·</span> AI</p>
         <h1 id="profile-name">Sandesh <span>Kadel</span></h1>
         <p class="role">Full-stack developer</p>
-        <p class="study">Computer Engineering student <span class="separator">/</span> Kathmandu, Nepal</p>
+        <p class="study">Computer Engineering student<br>Kathmandu, Nepal</p>
         <p class="tagline">Small steps. Big dreams.</p>
       </header>
 
@@ -49,40 +52,47 @@
         <article class="card">
           <p class="card-index">01 / BUILD</p>
           <h2>What I do</h2>
-          <p>I build web, mobile and AI-powered products for businesses and communities.</p>
+          <p>I build web, mobile and AI-powered products for Nepali businesses and startups.</p>
         </article>
         <article class="card">
           <p class="card-index">02 / STACK</p>
           <h2>My stack</h2>
-          <p>Python, Flask, FastAPI, JavaScript, React, React Native, Kotlin and Swift.</p>
+          <p>Flask, FastAPI, Node.js, React, React Native, JavaScript, Three.js and GSAP.</p>
         </article>
         <article class="card">
           <p class="card-index">03 / HIGHLIGHT</p>
           <h2>SafeGuard</h2>
-          <p>An award-recognized family safety project built with a focus on practical impact.</p>
+          <p>An award-recognized family safety solution built around practical impact.</p>
         </article>
         <article class="card">
-          <p class="card-index">04 / PROJECTS</p>
+          <p class="card-index">04 / SHIPPED</p>
           <h2>Selected work</h2>
-          <p>SafeGuard, LudoKing, IELTS assessment tools and developer-focused products.</p>
+          <p>SafeGuard · LudoKing · IELTS assessment tools · developer products.</p>
         </article>
         <article class="card">
           <p class="card-index">05 / EXPLORE</p>
           <h2>Into</h2>
-          <p>AI research, automation, systems, emerging technology and tech communities.</p>
+          <p>AI, automation, emerging technology, systems and tech communities.</p>
         </article>
       </div>
 
       <nav class="profile-links" aria-label="Profile links">
         <a href="https://github.com/Sandeshkadel" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://www.linkedin.com/in/sandeshkadel" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/sandeshkadel/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
         <a href="https://sandeshkadel23.com.np" target="_blank" rel="noopener noreferrer">Website <span aria-hidden="true">↗</span></a>
       </nav>
       <footer class="profile-footer">
-        <span>DESIGNED TO BUILD · BUILT TO LEARN</span>
-        <span class="footer-version">PROFILE.SYS <b>v1.0</b></span>
+        <span>DESIGNED TO BUILD <b>·</b> BUILT TO LEARN</span>
+        <span class="footer-version">PROFILE.SYS <strong>v1.0</strong></span>
       </footer>
     </section>
   </main>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>AI AUTOMATION ✳ FULL-STACK ✳ FLASK ✳ REACT ✳ 3D WEB ✳ MOTION ✳ SYSTEMS ✳ MACHINE LEARNING ✳</span>
+      <span>AI AUTOMATION ✳ FULL-STACK ✳ FLASK ✳ REACT ✳ 3D WEB ✳ MOTION ✳ SYSTEMS ✳ MACHINE LEARNING ✳</span>
+    </div>
+  </div>
 </body>
 </html>

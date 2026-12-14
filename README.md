@@ -1,36 +1,38 @@
 <div align="center">
-  <a href="https://sandeshkadel-profile.vercel.app/" title="Open the interactive portfolio">
-    <img src="assets/profile-preview.webp" alt="Sandesh Kadel in a binary portrait with falling digits and a concise developer profile summary." width="100%">
+  <a href="https://sandeshkadel.github.io/Sandeshkadel/" title="Open the interactive portfolio">
+    <img
+      src="https://raw.githubusercontent.com/Sandeshkadel/Sandeshkadel/main/assets/profile-overview.gif"
+      alt="Animated digital profile of Sandesh Kadel: falling binary digits, a portrait forming from 0s and 1s, a lime cursor spotlight, and five developer information cards."
+      width="100%"
+    />
   </a>
-  <h1>Hi, I'm Sandesh Kadel</h1>
-  <p><strong>Full-Stack Developer · Computer Engineering Student · AI Builder</strong></p>
-  <p>Kathmandu, Nepal</p>
   <p>
-    <a href="https://sandeshkadel-profile.vercel.app/">Interactive Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/sandeshkadel/">LinkedIn</a> ·
-    <a href="https://sandeshkadel23.com.np">Personal Website</a>
+    <a href="https://sandeshkadel.github.io/Sandeshkadel/">Open the interactive portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Sandeshkadel">GitHub</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/sandeshkadel/">LinkedIn</a>
   </p>
 </div>
 
 ---
 
-## About
+## About me
 
-I build practical software across web, mobile and AI, with an interest in turning ideas into useful products. I enjoy working across the full development cycle: shaping a concept, designing the experience, building the system and testing it.
+I am a full-stack developer and Computer Engineering student based in Kathmandu, Nepal. I build web, mobile and AI-powered products, and enjoy taking ideas from early prototypes through implementation and testing.
 
-- Developing full-stack and mobile applications.
-- Exploring applied AI, automation and systems engineering.
-- Contributing to technology communities and collaborative projects.
-- Based in Kathmandu, Nepal.
+- Building practical software for businesses, learners and communities.
+- Exploring applied AI, automation, developer tools and systems engineering.
+- Organising and contributing to technology communities.
 
-## Areas I work in
+## Focus areas
 
-| Area | Focus |
+| Area | What I work on |
 | --- | --- |
 | Web engineering | Responsive interfaces, APIs, backend services and product architecture |
-| Mobile development | Android, cross-platform applications and iOS exploration |
+| Mobile development | Android, cross-platform apps and iOS exploration |
 | Applied AI | Conversational systems, AI-assisted workflows and experimentation |
-| Systems | Performance, automation, developer tooling and software quality |
+| Systems | Automation, performance, developer tooling and software quality |
 
 ## Technology
 
@@ -42,18 +44,18 @@ I build practical software across web, mobile and AI, with an interest in turnin
 
 - **[SafeGuard](https://github.com/Sandeshkadel/safeguard-family)** — a family safety and digital wellbeing project recognised at Codeavour 7.0 Nepal Nationals.
 - **[LudoKing](https://github.com/Sandeshkadel/LudoKing)** — a board-game application project.
-- **Developer and learning tools** — experiments spanning product engineering, automation and AI-supported learning.
+- **Developer and learning tools** — projects and experiments across product engineering, automation and AI-supported learning.
 
 ## Current interests
 
-I am especially interested in efficient AI systems, GPU kernel optimisation, LLM evaluation, AI-assisted software engineering and building reliable products that work in real-world settings.
+Efficient AI systems, GPU kernel optimisation, LLM evaluation, AI-assisted software engineering and dependable products that work in real-world settings.
 
-## Find me
+---
 
-<p>
+<p align="center">
   <a href="https://github.com/Sandeshkadel">GitHub</a> ·
   <a href="https://www.linkedin.com/in/sandeshkadel/">LinkedIn</a> ·
-  <a href="https://sandeshkadel23.com.np">Website</a>
+  <a href="https://sandeshkadel23.com.np">Personal website</a>
 </p>
 
 <p align="center"><sub>Build with curiosity. Ship with care. Keep learning.</sub></p>
