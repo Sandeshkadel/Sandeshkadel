@@ -1,12 +1,12 @@
 <div align="center">
-  <a href="https://sandeshkadel.github.io/Sandeshkadel/" title="Open the interactive portfolio">
-    <img src="assets/profile-preview.webp" alt="Sandesh Kadel in a black suit with binary digits behind his portrait and a developer profile summary." width="100%">
+  <a href="https://sandeshkadel-profile.vercel.app/" title="Open the interactive portfolio">
+    <img src="assets/profile-preview.webp" alt="Sandesh Kadel in a binary portrait with falling digits and a concise developer profile summary." width="100%">
   </a>
   <h1>Hi, I'm Sandesh Kadel</h1>
   <p><strong>Full-Stack Developer · Computer Engineering Student · AI Builder</strong></p>
   <p>Kathmandu, Nepal</p>
   <p>
-    <a href="https://sandeshkadel.github.io/Sandeshkadel/">Interactive Portfolio</a> ·
+    <a href="https://sandeshkadel-profile.vercel.app/">Interactive Portfolio</a> ·
     <a href="https://www.linkedin.com/in/sandeshkadel/">LinkedIn</a> ·
     <a href="https://sandeshkadel23.com.np">Personal Website</a>
   </p>
