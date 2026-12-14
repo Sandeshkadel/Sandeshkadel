@@ -1,13 +1,13 @@
 <div align="center">
-  <a href="https://sandeshkadel.github.io/Sandeshkadel/" title="Open the interactive portfolio">
+  <a href="https://sandeshkadel-profile.vercel.app/" title="Open the interactive portfolio">
     <img
-      src="https://raw.githubusercontent.com/Sandeshkadel/Sandeshkadel/main/assets/profile-overview.gif"
-      alt="Animated digital profile of Sandesh Kadel: falling binary digits, a portrait forming from 0s and 1s, a lime cursor spotlight, and five developer information cards."
+      src="https://raw.githubusercontent.com/Sandeshkadel/Sandeshkadel/main/assets/profile-preview.webp"
+      alt="Sandesh Kadel's digital developer profile banner, with a binary portrait and five information cards."
       width="100%"
     />
   </a>
   <p>
-    <a href="https://sandeshkadel.github.io/Sandeshkadel/">Open the interactive portfolio</a>
+    <a href="https://sandeshkadel-profile.vercel.app/">Open the interactive portfolio</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/Sandeshkadel">GitHub</a>
     &nbsp;·&nbsp;
